@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use ContactFlow, please cite the paper below."
+title: "ContactFlow"
+abstract: "Contact Flow is the trajectory of the 3D contact points between a hand or gripper and an object. ContactFlow is a Wan-based, action-conditioned video world model for robot manipulation conditioned on it."
+type: software
+repository-code: "https://github.com/rpl-bonn/contactflow"
+url: "https://rpl-bonn.github.io/contactflow/"
+keywords:
+  - video world model
+  - robot manipulation
+  - 3D contact trajectories
+  - cross-embodiment
+  - video prediction
+authors:
+  - {family-names: Azirar, given-names: Sami}
+  - {family-names: Pallotta, given-names: Enrico}
+  - {family-names: Nogga, given-names: Jan}
+  - {family-names: Gall, given-names: Jürgen}
+  - {family-names: Behnke, given-names: Sven}
+  - {family-names: Blum, given-names: Hermann}
+preferred-citation:
+  type: article
+  title: "ContactFlow: A video action conditioning that transfers across embodiments"
+  authors:
+    - {family-names: Azirar, given-names: Sami}
+    - {family-names: Pallotta, given-names: Enrico}
+    - {family-names: Nogga, given-names: Jan}
+    - {family-names: Gall, given-names: Jürgen}
+    - {family-names: Behnke, given-names: Sven}
+    - {family-names: Blum, given-names: Hermann}
+  journal: "arXiv preprint"
+  identifiers:
+    - {type: other, value: "arXiv:2607.26579"}
+  url: "https://arxiv.org/abs/2607.26579"
+  year: 2026
