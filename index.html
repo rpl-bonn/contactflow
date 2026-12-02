@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="ContactFlow is an embodiment-agnostic action representation for video world models, built from trajectories of 3D contact points."
+      content="Contact Flow: 3D contact trajectories as one action for hands and robots. A Wan-based video world model conditioned on it transfers to unseen robots."
     />
     <meta name="theme-color" content="#f3ff63" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="ContactFlow" />
+    <meta property="og:title" content="ContactFlow: action-conditioned video world models for robot manipulation from 3D contact" />
     <meta
       property="og:description"
-      content="A video action conditioning that transfers across embodiments."
+      content="Contact Flow: 3D contact trajectories as one action for hands and robots. A Wan-based video world model conditioned on it transfers to unseen robots."
     />
     <meta
       property="og:image"
@@ -20,7 +20,54 @@
     />
     <meta property="og:url" content="https://rpl-bonn.github.io/contactflow/" />
     <meta name="twitter:card" content="summary_large_image" />
-    <title>ContactFlow</title>
+    <title>ContactFlow: action-conditioned video world models for robot manipulation from 3D contact</title>
+    <link rel="canonical" href="https://rpl-bonn.github.io/contactflow/" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ScholarlyArticle",
+        "headline": "ContactFlow: A video action conditioning that transfers across embodiments",
+        "name": "ContactFlow",
+        "description": "Contact Flow: 3D contact trajectories as one action for hands and robots. A Wan-based video world model conditioned on it transfers to unseen robots.",
+        "url": "https://rpl-bonn.github.io/contactflow/",
+        "sameAs": [
+          "https://arxiv.org/abs/2607.26579",
+          "https://huggingface.co/papers/2607.26579"
+        ],
+        "datePublished": "2026-07-29",
+        "author": [
+          {
+            "@type": "Person",
+            "name": "Sami Azirar"
+          },
+          {
+            "@type": "Person",
+            "name": "Enrico Pallotta"
+          },
+          {
+            "@type": "Person",
+            "name": "Jan Nogga"
+          },
+          {
+            "@type": "Person",
+            "name": "Jürgen Gall"
+          },
+          {
+            "@type": "Person",
+            "name": "Sven Behnke"
+          },
+          {
+            "@type": "Person",
+            "name": "Hermann Blum"
+          }
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "University of Bonn"
+        },
+        "keywords": "Contact Flow, video world model, action-conditioned video generation, robot manipulation, cross-embodiment, zero-shot, Wan, human video"
+      }
+    </script>
     <script>
       document.documentElement.classList.add("js");
     </script>
@@ -54,28 +101,22 @@
       </nav>
     </header>
 
-    <aside class="construction-banner" aria-label="Website status">
-      <div class="construction-sign">
-        <span class="construction-symbol" aria-hidden="true"></span>
-        <span class="construction-copy">
-          <strong>Under construction</strong>
-          <small>Official project page · coming soon</small>
-        </span>
-      </div>
-    </aside>
-
     <main id="main">
       <section class="hero" id="top">
         <div class="hero-copy">
           <div class="eyebrow">
             <span class="status-dot" aria-hidden="true"></span>
-            Paper and resources coming soon
+            Paper on arXiv · code and model weights coming soon
           </div>
           <h1>ContactFlow</h1>
           <p class="hero-lede">
-            ContactFlow is an embodiment-agnostic action representation that
-            describes manipulation through trajectories of 3D contact points—
-            shared by hands, grippers, and robots.
+            <strong>ContactFlow: A video action conditioning that transfers
+            across embodiments.</strong> Sami Azirar, Enrico Pallotta, Jan Nogga,
+            Jürgen Gall, Sven Behnke, Hermann Blum. University of Bonn and
+            Lamarr Institute.
+          </p>
+          <p class="hero-lede">
+            Contact Flow is the trajectory of the 3D contact points between an actor, a human hand or a robot gripper, and an object. It is one action for hands and robots. ContactFlow conditions a Wan-based video world model on Contact Flow, trains it on human and robot video, and uses it to check robot actions before execution. The model transfers zero-shot to robots, scenes and objects that it did not see in training.
           </p>
           <div class="hero-actions">
             <a
@@ -86,9 +127,14 @@
             >
               View repository <span aria-hidden="true">↗</span>
             </a>
-            <span class="button button-muted" aria-disabled="true">
-              Paper coming soon
-            </span>
+            <a
+              class="button button-primary"
+              href="https://arxiv.org/abs/2607.26579"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Paper on arXiv <span aria-hidden="true">↗</span>
+            </a>
           </div>
         </div>
 
@@ -427,11 +473,10 @@
       <section class="section resources-section" id="resources">
         <div class="section-heading reveal">
           <p class="section-index">03 / Release</p>
-          <h2>Resources are<br />on the way.</h2>
+          <h2>Paper, code<br />and models.</h2>
           <p>
-            This is the official release repository. We will update it with the
-            paper, implementation, checkpoints, and processing tools as they
-            become available.
+            The paper is on arXiv. The code and the model weights are coming
+            and will be released in the ContactFlow repository on GitHub.
           </p>
         </div>
 
@@ -448,21 +493,25 @@
             </span>
             <span class="resource-status live">Live ↗</span>
           </a>
-          <div>
+          <a
+            href="https://arxiv.org/abs/2607.26579"
+            target="_blank"
+            rel="noreferrer"
+          >
             <span class="resource-id">02</span>
             <span>
               <strong>Paper</strong>
-              <small>Manuscript and supplementary material</small>
+              <small>arXiv 2607.26579</small>
             </span>
-            <span class="resource-status">Coming soon</span>
-          </div>
+            <span class="resource-status live">Live ↗</span>
+          </a>
           <div>
             <span class="resource-id">03</span>
             <span>
               <strong>Code &amp; models</strong>
               <small>Training, inference, and checkpoints</small>
             </span>
-            <span class="resource-status">Under construction</span>
+            <span class="resource-status">Coming soon</span>
           </div>
           <div>
             <span class="resource-id">04</span>
@@ -479,12 +528,14 @@
             <span class="status-dot" aria-hidden="true"></span>
             Citation
           </div>
-          <code>@inproceedings{contactflow2026,<br />
-&nbsp;&nbsp;title = {ContactFlow: A Video Action Conditioning<br />
-&nbsp;&nbsp;&nbsp;&nbsp;that Transfers Across Embodiments},<br />
+          <code>@article{azirar2026contactflow,<br />
+&nbsp;&nbsp;title = {ContactFlow: A video action conditioning<br />
+&nbsp;&nbsp;&nbsp;&nbsp;that transfers across embodiments},<br />
+&nbsp;&nbsp;author = {Azirar, Sami and Pallotta, Enrico and Nogga, Jan<br />
+&nbsp;&nbsp;&nbsp;&nbsp;and Gall, J{\"u}rgen and Behnke, Sven and Blum, Hermann},<br />
+&nbsp;&nbsp;journal = {arXiv preprint arXiv:2607.26579},<br />
 &nbsp;&nbsp;year = {2026}<br />
 }</code>
-          <p>Complete author and venue metadata will be added after review.</p>
         </div>
       </section>
     </main>
